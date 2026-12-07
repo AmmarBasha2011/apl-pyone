@@ -1,0 +1,20 @@
+{
+  "name": "pyone",
+  "package": "pyone",
+  "version": "1.0.0",
+  "title": "مكتبة pyone — مكتبة pyone للغة APL للغة APL",
+  "description": "مكتبة pyone للغة APL. كلمات عربية للغة APL تلف حزمة pyone.",
+  "entry": "pyone_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyone"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyone"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyone"
+}
