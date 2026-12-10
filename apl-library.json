@@ -3,7 +3,7 @@
  "package": "pyone",
  "version": "1.0.0",
  "title": "مكتبة pyone للغة APL",
- "description": "مكتبة pyone للغة APL. كلمات عربية للغة APL تلف حزمة pyone.",
+ "description": "إدارة السحب الخاصة عبر OpenNebula بأسماء عربية: الأجهزة والصور والأقراص.",
  "entry": "pyone_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
